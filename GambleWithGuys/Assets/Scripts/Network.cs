@@ -5,7 +5,7 @@ using UnityEngine;
 public class Network : MonoBehaviour
 {
     // Tady bude zadávat Client IP adresu Hosta
-    private string ipAddress = " 10.107.184.87";
+    private string ipAddress = "10.107.184.87";
     private ushort port = 7777;
 
     private void OnGUI()
